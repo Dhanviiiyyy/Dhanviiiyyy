@@ -41,11 +41,11 @@ an ai-powered interview preparation platform that extracts structured informatio
 
 ---
 
-**[optiquant](https://github.com/Dhanviiiyyy/OptiQuant)**
+**[deep hedging](https://github.com/Dhanviiiyyy/deep-hedging)**
 
-a quantitative portfolio optimization platform implementing classical portfolio theory, convex optimization, transaction cost penalties and rolling-window backtesting.
+a team research project on whether neural hedging policies beat classical hedges for options under transaction costs and model misspecification. mlp and lstm policies trained with mse and cvar objectives are compared against black–scholes, leland and whalley–wilmott baselines, and stress-tested on heston and merton jump markets.
 
-`python` · `cvxpy` · `numpy` · `pandas` · `streamlit`
+`python` · `pytorch` · `numpy` · `scipy` · `pandas`
 
 ---
 
@@ -53,11 +53,15 @@ a quantitative portfolio optimization platform implementing classical portfolio 
 
 **languages**
 
-`python` · `c++` · `c`· `sql` · `risc-v assembly` · `typescript` 
+`python` · `c++` · `c` · `sql` · `risc-v assembly` · `typescript`
+
+**problem solving**
+
+`data structures & algorithms` · `500+ problems on codeforces & leetcode`
 
 **machine learning & data**
 
-`numpy` ·`pytorch` · `scikit-learn` ·  `pandas` · `matplotlib` · `cvxpy`
+`numpy` · `pytorch` · `scikit-learn` · `pandas` · `matplotlib` · `cvxpy`
 
 **backend & systems**
 
