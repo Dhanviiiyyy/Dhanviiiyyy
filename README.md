@@ -2,9 +2,9 @@
 
 # hi, i'm shreedhanvi🌻
 
-### artificial intelligence · machine learning · sde · quantitative computing
+### artificial intelligence · machine learning · sde· quantitative computing
 
-<img src="https://skillicons.dev/icons?i=cpp,python,c,ts,pytorch,git,linux,vscode&perline=9" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,cpp,c,ts,fastapi,nextjs,postgres,git,linux,vscode&perline=12" />
 
 </div>
 
@@ -12,23 +12,30 @@
 
 ### 🪻 about me
 
-i'm an artificial intelligence undergrad at **iit hyderabad**, interested in building systems that combine machine learning, mathematical modeling and practical engineering.
+i'm an artificial intelligence undergrad at **iit hyderabad**, interested in building machine learning systems that are rigorous to evaluate and practical to deploy.
 
-currently exploring:
+currently:
 
-  - deep learning for healthcare diagnosis
-  - multi-agent systems
-  - robotics
-  - ai in finance
-  - reinforcement learning
+  - studying deep learning for healthcare diagnosis
+  - working with vision foundation models and parameter-efficient fine-tuning
+  - exploring computer architecture, from risc-v assembly to custom instruction-set extensions
+  - interested in ai in finance, multi-agent systems and rl
 
 ---
 
 ### 🌷 featured projects
 
+**[industrial defect detection](https://github.com/Dhanviiiyyy/Industrial-Defect-Detection)**
+
+benchmarks cnns against vision foundation models for industrial defect detection on mvtec ad, with lora written from scratch, a leak-free evaluation protocol and deployment profiling. dinov2 reaches 0.997 auroc vs 0.835 for resnet-50, and lora matches it while training 0.67% of parameters.
+
+`python` · `pytorch` · `dinov2` · `lora` · `mvtec ad`
+
+---
+
 **[prepforge](https://github.com/Dhanviiiyyy/PrepForge)**
 
-an ai-powered interview preparation platform that extracts structured information from resumes and generates project-specific technical questions with personalized feedback.
+an ai-powered interview preparation platform that extracts structured information from resumes with validated llm outputs and generates project-specific technical questions with personalized feedback.
 
 `python` · `fastapi` · `next.js` · `postgresql` · `supabase` · `gemini`
 
@@ -36,33 +43,25 @@ an ai-powered interview preparation platform that extracts structured informatio
 
 **[optiquant](https://github.com/Dhanviiiyyy/OptiQuant)**
 
-a quantitative portfolio optimization platform implementing classical portfolio theory, convex optimization, transaction cost penalties, and rolling-window backtesting.
+a quantitative portfolio optimization platform implementing classical portfolio theory, convex optimization, transaction cost penalties and rolling-window backtesting.
 
 `python` · `cvxpy` · `numpy` · `pandas` · `streamlit`
 
 ---
 
-**[industrial defect detection](https://github.com/Dhanviiiyyy/Industrial-Defect-Detection)**
-
-a computer vision benchmarking framework comparing cnns and vision foundation models for industrial anomaly detection, with a focus on few-shot adaptation, manual lora implementation, and deployment-oriented performance profiling.
-
-`python` · `pytorch` · `computer vision` · `lora` · `mvtec ad`
-
----
-
-### ✨ interests & tools
+### ✨ skills & tools
 
 **languages**
 
-`python` · `c++` · `c` · `typescript` · `sql`
+`python` · `c++` · `c`· `sql` · `risc-v assembly` · `typescript` 
 
 **machine learning & data**
 
-`pytorch` · `numpy` · `pandas` · `cvxpy`
+`numpy` ·`pytorch` · `scikit-learn` ·  `pandas` · `matplotlib` · `cvxpy`
 
 **backend & systems**
 
-`fastapi` · `next.js` · `postgresql` · `sqlalchemy` · `git` · `linux`
+`fastapi` · `next.js` · `postgresql` · `sqlalchemy` · `git` · `linux` · `pytest`
 
 ---
 ### 💌 let's connect
