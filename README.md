@@ -2,7 +2,7 @@
 
 # hi, i'm shreedhanvi🌻
 
-### artificial intelligence · machine learning · sde· quantitative computing
+### artificial intelligence · machine learning · sde · quantitative computing
 
 <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,cpp,c,ts,fastapi,nextjs,postgres,git,linux,vscode&perline=12" />
 
